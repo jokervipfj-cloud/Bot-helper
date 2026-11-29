@@ -19,7 +19,7 @@ from telegram.ext import (
 )
 
 # ================= إعدادات البوت الأساسية =================
-BOT_TOKEN = "8963125630:AAFOF5_wrsTCkc75LG0-6RKloKmXqMVF_As"
+BOT_TOKEN = "8963125630:AAE12BBBowEhggjzA1zTATNcO29pPGsf0pc"
 OWNER_ID = 1855731015  # ضع الآيدي (Telegram ID) الخاص بك كمالك للبوت
 
 DB_NAME = "bot_database.db"
